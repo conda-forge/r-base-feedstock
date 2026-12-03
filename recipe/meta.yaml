@@ -27,7 +27,7 @@ source:
       - 0018-Fix-path-to-TCL-TK.patch
 
 build:
-  number: 13
+  number: 14
   no_link:
     - lib/R/doc/html/packages.html
 
@@ -67,7 +67,7 @@ outputs:
         - {{ compiler('m2w64_c') }}          # [win]
         - {{ compiler('m2w64_cxx') }}        # [win]
         - {{ compiler('m2w64_fortran') }}    # [win]
-        - {{ posix }}pkg-config
+        - {{ posix }}pkgconf
         - m2-base                            # [win]
         - m2-diffutils                       # [win]
         - m2-make                            # [win]
@@ -81,7 +81,8 @@ outputs:
         #- texlive-core                       # [unix]
         - texinfo                            # [unix]
         - openjdk
-        - {{ posix }}autoconf 2.71
+        - autoconf 2.71                      # [unix]
+        - m2-autoconf2.71                    # [win]
         - m2-automake-wrapper                # [win]
         - automake                           # [not win]
         - make                               # [not win]
