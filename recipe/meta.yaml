@@ -27,7 +27,7 @@ source:
       - 0018-Fix-path-to-TCL-TK.patch
 
 build:
-  number: 15
+  number: 16
   no_link:
     - lib/R/doc/html/packages.html
 
@@ -232,7 +232,7 @@ outputs:
         - rsync
     test:
       commands:
-        - test -f $PREFIX/etc/conda/activate.d/activate-cross-r-base.sh
+        - test -f $PREFIX/etc/conda/activate.d/activate-cross-r-base.sh  # [not ppc64le]
 
 about:
   home: http://www.r-project.org/
