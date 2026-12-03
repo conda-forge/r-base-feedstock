@@ -81,7 +81,8 @@ outputs:
         #- texlive-core                       # [unix]
         - texinfo                            # [unix]
         - openjdk
-        - {{ posix }}autoconf 2.71
+        - autoconf 2.71                      # [unix]
+        - m2-autoconf2.71                    # [win]
         - m2-automake-wrapper                # [win]
         - automake                           # [not win]
         - make                               # [not win]
