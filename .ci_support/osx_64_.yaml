@@ -43,7 +43,7 @@ libblas:
 libcurl:
 - '8'
 libdeflate:
-- '1.26'
+- '1.27'
 libiconv:
 - '1'
 libjpeg_turbo:
