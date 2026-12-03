@@ -232,7 +232,7 @@ outputs:
         - rsync
     test:
       commands:
-        - test -f $PREFIX/etc/conda/activate.d/activate-cross-r-base.sh
+        - test -f $PREFIX/etc/conda/activate.d/activate-cross-r-base.sh  # [not ppc64le]
 
 about:
   home: http://www.r-project.org/
