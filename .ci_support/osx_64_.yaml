@@ -5,7 +5,7 @@ bzip2:
 c_compiler:
 - clang
 c_compiler_version:
-- '21'
+- '22'
 c_stdlib:
 - macosx_deployment_target
 c_stdlib_version:
@@ -19,7 +19,7 @@ channel_targets:
 cxx_compiler:
 - clangxx
 cxx_compiler_version:
-- '21'
+- '22'
 expat:
 - '2'
 fontconfig:
@@ -37,7 +37,7 @@ glib:
 gsl:
 - '2.8'
 icu:
-- '78'
+- '79'
 libblas:
 - 3.9.* *netlib
 libcurl:
@@ -57,7 +57,7 @@ libpng:
 libtiff:
 - '4.7'
 llvm_openmp:
-- '21'
+- '22'
 macos_machine:
 - x86_64-apple-darwin13.4.0
 pango:
