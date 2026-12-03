@@ -35,7 +35,7 @@ gettext:
 glib:
 - '2'
 gsl:
-- '2.7'
+- '2.8'
 icu:
 - '79'
 libblas:
