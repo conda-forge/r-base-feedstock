@@ -1,13 +1,10 @@
-azure:
-  store_build_artifacts: true
 bot:
   abi_migration_branches:
   - 4.3.x
   - 4.4.x
 build_platform:
-  linux_aarch64: linux_64
   linux_ppc64le: linux_64
-  osx_arm64: osx_64
+  linux_riscv64: linux_64
 conda_build:
   pkg_format: '2'
 conda_forge_output_validation: true
@@ -16,5 +13,7 @@ github:
   tooling_branch_name: main
 provider:
   linux_aarch64: native
-  linux_ppc64le: native
+  osx_arm64: native
 test: native_and_emulated
+workflow_settings:
+  store_build_artifacts: true
